@@ -21,8 +21,8 @@
 
 `* Home.jsp`
 - Firstly, all the UI design and styling is done in this JSP file. This interface gives the user the option of selecting the image either from the local machine or Facebook. If the user decides to select an image from Facebook then the picture is sent to the servlet for further processing and if the user selects to upload the photo from the local machine to the blobstore, then the Upload servlet is invoked for processing.
+
 `* Lables.jsp`
 
+This is the second page right after selecting the picture where the labels for the picture are displayed after the pictures have been analyzed using the CloudVision API. It contains the necessary UI styling for this page which also has an option to post the analyzed image to Facebook.
 
-
-`* Labels.jsp`
