@@ -16,5 +16,3 @@
 7) Youtube video link
 
 8) [Analytics](https://github.com/sannihitaylm/Project1/wiki/8.-Analytics)
-
-9) Challenges and Issues faced
