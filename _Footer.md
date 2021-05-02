@@ -1,4 +1,4 @@
-### Project Hashtag Suggestor:
+### Hashtag Suggestor:
 
 
 1) [Introduction](https://github.com/sannihitaylm/Project1/wiki/1.-Introduction)
