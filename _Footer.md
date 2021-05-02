@@ -5,9 +5,9 @@
 
 2) [Application Workflow](https://github.com/sannihitaylm/Project1/wiki/2.-Application-work-flow)
 
-2) [Description](https://github.com/sannihitaylm/Project1/wiki/2.-Description)
+2) [Description](https://github.com/sannihitaylm/Project1/wiki/3.-Description)
 
-3) [Demonstration of Application working](https://github.com/sannihitaylm/Project1/wiki/3.-Demonstration-of-Application-working)
+3) [Demonstration of Application working](https://github.com/sannihitaylm/Project1/wiki/4.-Demonstration-of-Application-working)
 
 4) [GAE Issues and Google Datastore](https://github.com/sannihitaylm/Project1/wiki/4.-GAE-Issues-and-GAE-Datastore)
 
