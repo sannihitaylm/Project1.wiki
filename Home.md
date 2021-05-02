@@ -1,1 +1,1 @@
-Welcome to the Project1 Hashtag Suggestor wiki!
+Welcome to Project1 Hashtag Suggestor wiki!
