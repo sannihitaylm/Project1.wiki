@@ -3,6 +3,8 @@
 
 1) [Introduction](https://github.com/sannihitaylm/Project1/wiki/1.-Introduction)
 
+2) [Project Workflow] (https://github.com/sannihitaylm/Project1/wiki/2.-Project Workflow)
+
 2) [Description](https://github.com/sannihitaylm/Project1/wiki/2.-Description)
 
 3) [Demonstration of Application working](https://github.com/sannihitaylm/Project1/wiki/3.-Demonstration-of-Application-working)
