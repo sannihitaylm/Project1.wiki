@@ -1,7 +1,7 @@
 ### Hashtag Suggestor:
 
 
-1) [Introduction](https://github.com/sannihitaylm/Project1/wiki/1.-Project-Description)
+1) [Introduction](https://github.com/sannihitaylm/Project1/wiki/1.-Introduction)
 
 2) [Description](https://github.com/sannihitaylm/Project1/wiki/3.-Description)
 
