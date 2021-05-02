@@ -3,7 +3,7 @@
 
 1) [Introduction](https://github.com/sannihitaylm/Project1/wiki/1.-Introduction)
 
-2) [Introduction](https://github.com/sannihitaylm/Project1/wiki/1.-Introduction)
+2) [Application Workflow](https://github.com/sannihitaylm/Project1/wiki/1.-Application-work-flow)
 
 2) [Description](https://github.com/sannihitaylm/Project1/wiki/2.-Description)
 
