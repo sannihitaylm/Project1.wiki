@@ -1,4 +1,4 @@
-### GAE/Other Issues:
+### 4.1 GAE/Other Issues:
 
 In this project, we did not face any issues with the Google App Engine and Google Datastore.
 Although we had other issues as follows,
@@ -9,7 +9,7 @@ Facebook buttons like Share and Continue with Facebook buttons are not working a
 
 Retrieving FB user images of a user is working in some systems only. For example, one of my teammates is able to see images in another system or not in their system for the application.
 
-### Google AppEngine Datastore:
+### 4.2 Google Appengine Datastore:
 
 1) In this application we store the data in the image_ID, image_URL where the labels that have been generated have a score high than 75% to this Entity named **User_Images** in the Google Datastore.
 
