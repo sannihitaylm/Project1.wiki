@@ -8,7 +8,7 @@
 
 3) [Demonstration of the Application working](https://github.com/sannihitaylm/Project1/wiki/3.-Demonstration-of-Application-working)
 
-4) [GAE Issues and Google Datastore](https://github.com/sannihitaylm/Project1/wiki/4.-GAE-Issues-and-GAE-Datastore)
+4) [GAE Issues and Google Datastore](https://github.com/sannihitaylm/Project1/wiki/4-GAE-Issues-and-GAE-Datastore)
 
 5) [Java Code Documentation](https://github.com/sannihitaylm/Project1/wiki/5.-Java-Code-Documentation)
 
