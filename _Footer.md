@@ -1,5 +1,6 @@
 ### Hashtag Suggestor:
 
+[Initial Proposal](https://github.com/sannihitaylm/Project1/wiki/Project1-proposal)
 
 1) [Introduction](https://github.com/sannihitaylm/Project1/wiki/1.-Introduction)
 
