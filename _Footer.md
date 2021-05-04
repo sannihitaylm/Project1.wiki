@@ -10,7 +10,7 @@
 
 4) [GAE Issues and Google Datastore](https://github.com/sannihitaylm/Project1/wiki/4-GAE-Issues-and-GAE-Datastore)
 
-5) [Java Code Documentation](https://github.com/sannihitaylm/Project1/wiki/5.-Java-Code-Documentation)
+5) [Java Code Documentation](http://csweb01.csueastbay.edu/~zj2972/Project1/)
 
 6) [Code](https://github.com/sannihitaylm/Project1/wiki/6.-Code)
 
