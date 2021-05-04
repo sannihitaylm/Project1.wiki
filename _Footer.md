@@ -14,6 +14,6 @@
 
 6) [Code](https://github.com/sannihitaylm/Project1/wiki/6.-Code)
 
-7) [Youtube Video link](https://youtu.be/SQN7dW75JLM)
+7) [Youtube Video link](https://youtu.be/GfQCarSVUuc)
 
 8) [Analytics](https://github.com/sannihitaylm/Project1/wiki/8.-Analytics)
